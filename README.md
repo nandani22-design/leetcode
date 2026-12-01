@@ -12,6 +12,7 @@
 ## Array
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/nandani22-design/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/nandani22-design/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/nandani22-design/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nandani22-design/leetcode/tree/master/0283-move-zeroes) |
@@ -33,6 +34,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/nandani22-design/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/nandani22-design/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nandani22-design/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/nandani22-design/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -48,6 +50,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/nandani22-design/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/nandani22-design/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nandani22-design/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
