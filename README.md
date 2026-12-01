@@ -60,10 +60,12 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/nandani22-design/leetcode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/nandani22-design/leetcode/tree/master/0412-fizz-buzz) |
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/nandani22-design/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/nandani22-design/leetcode/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
