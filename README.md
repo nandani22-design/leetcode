@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/nandani22-design/leetcode/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nandani22-design/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/nandani22-design/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/nandani22-design/leetcode/tree/master/2235-add-two-integers) |
@@ -19,6 +20,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/nandani22-design/leetcode/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/nandani22-design/leetcode/tree/master/1929-concatenation-of-array) |
 ## Matrix
 |  |
@@ -45,4 +47,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nandani22-design/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/nandani22-design/leetcode/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
